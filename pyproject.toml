@@ -1,0 +1,30 @@
+[project]
+name = "whois-telegram-bot"
+version = "0.1.0"
+description = "Whois telegram bot"
+readme = "README.md"
+license-files = [ "LICENSE" ]
+authors = [ { name = "Vlad Korneev", email = "veenrok@veenrok.com" } ]
+requires-python = ">=3.10"
+classifiers = [
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+]
+dependencies = []
+
+[dependency-groups]
+dev = [
+  { include-group = "git-hooks" },
+  { include-group = "lint" },
+]
+git-hooks = [
+  "prek>=0.2.27",
+]
+lint = [
+  "ruff>=0.14.10",
+  "ty>=0.0.14",
+]
